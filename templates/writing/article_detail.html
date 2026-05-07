@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<article class="article-detail">
+  <p class="category">{{ article.get_category_display }}</p>
+
+  <h1>{{ article.title }}</h1>
+
+  {% if article.subtitle %}
+    <p class="subtitle">{{ article.subtitle }}</p>
+  {% endif %}
+
+  <div class="article-body">
+    {{ article.body|linebreaks }}
+  </div>
+</article>
+
+{% endblock %}

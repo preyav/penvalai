@@ -1,0 +1,79 @@
+body {
+  font-family: Georgia, serif;
+  color: #1f1f1f;
+  background: #faf7f1;
+  margin: 0;
+}
+
+.hero {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 64px;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 24px;
+  font-style: italic;
+}
+
+.intro {
+  font-size: 20px;
+  color: #555;
+}
+
+.section {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+}
+
+.card a {
+  color: #1f1f1f;
+  text-decoration: none;
+}
+
+.category {
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #8a6d3b;
+}
+
+.article-detail {
+  max-width: 760px;
+  margin: 80px auto;
+  padding: 0 20px;
+}
+
+.article-detail h1 {
+  font-size: 48px;
+}
+
+.subtitle {
+  font-size: 22px;
+  color: #666;
+}
+
+.article-body {
+  font-size: 21px;
+  line-height: 1.8;
+}
